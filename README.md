@@ -10,12 +10,11 @@ I’m a developer based in Nairobi, Kenya. My work at A3S Labs spans web product
 
 ## Recent public work
 
-- **[novartis-breast-cancer](https://github.com/simlexx-k/novartis-breast-cancer)** · Python · last push 2026-12-25
+- **[novartis-breast-cancer](https://github.com/simlexx-k/novartis-breast-cancer)** · Python · last push 2026-12-26
 - **[retinavessel-ai](https://github.com/simlexx-k/retinavessel-ai)** · Jupyter Notebook · last push 2026-12-21\
   Intelligent Retinal Vessel Segmentation Through Deep Learning
 - **[portfolio](https://github.com/simlexx-k/portfolio)** · TypeScript · last push 2026-12-16
 - **[kukuapp](https://github.com/simlexx-k/kukuapp)** · Kotlin · last push 2026-11-24
-- **[rotorfrontier](https://github.com/simlexx-k/rotorfrontier)** · TypeScript · last push 2026-09-26
 
 [Browse all public repositories](https://github.com/simlexx-k?tab=repositories)
 
